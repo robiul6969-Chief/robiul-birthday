@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ROBIUL ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background: linear-gradient(135deg, #ffe0f0, #e9d5ff, #fff0f5);
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #7b2869;
+    text-align: center;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px 18px;
+    position: relative;
+    z-index: 2;
+}
+
+.top-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: #d946a6;
+    margin-top: 20px;
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(38px, 10vw, 68px);
+    font-weight: 800;
+    background: linear-gradient(45deg, #ec4899, #9333ea);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-top: 12px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.04); }
+}
+
+.subtitle {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.date {
+    display: inline-block;
+    background: white;
+    padding: 9px 22px;
+    border-radius: 30px;
+    color: #db2777;
+    margin-top: 10px;
+    box-shadow: 0 5px 20px #e879b744;
+}
+
+.cake {
+    font-size: 105px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+    filter: drop-shadow(0 10px 10px #ec489944);
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.card {
+    background: rgba(255,255,255,0.83);
+    padding: 28px 22px;
+    border-radius: 25px;
+    box-shadow: 0 12px 35px #c084fc44;
+    margin: 25px 0;
+    border: 2px solid white;
+}
+
+.card h2 {
+    color: #db2777;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.message {
+    font-size: 17px;
+    line-height: 2;
+    white-space: pre-line;
+    color: #704269;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 35px;
+    background: linear-gradient(45deg, #ec4899, #a855f7);
+    color: white;
+    font-size: 16px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 12px 5px;
+    box-shadow: 0 6px 18px #db277744;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #db277766;
+}
+
+.surprise {
+    display: none;
+    background: white;
+    border-radius: 22px;
+    padding: 25px;
+    margin-top: 20px;
+    animation: appear .7s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: scale(.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.surprise h2 {
+    color: #e11d8d;
+    margin-bottom: 12px;
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 15px;
+    padding-bottom: 25px;
+}
+
+.balloon {
+    position: fixed;
+    bottom: -120px;
+    font-size: 40px;
+    animation: float 12s linear infinite;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0); }
+    100% { transform: translateY(-120vh) rotate(25deg); }
+}
+
+.heart {
+    position: fixed;
+    top: -30px;
+    animation: fall linear forwards;
+    pointer-events: none;
+    z-index: 5;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.music-btn {
+    background: white;
+    color: #db2777;
+    border: 1px solid #f9a8d4;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="balloons"></div>
+
+<main class="container">
+
+    <p class="top-text">A SPECIAL DAY FOR YOU</p>
+
+    <h1>HAPPY BIRTHDAY</h1>
+
+    <div class="subtitle">
+        Dear <b>ROBIUL</b> 💖
+    </div>
+
+    <div class="date">
+        🎂 20 March 2008
+    </div>
+
+    <div class="cake">🎂</div>
+
+    <p style="font-size:22px">
+        🎉💗 🥳 💗🎉
+    </p>
+
+    <section class="card">
+
+        <h2>💌 A Special Birthday Wish</h2>
+
+        <div class="message">
+🎂💖 শুভ জন্মদিন! 💖🎉
+
+তোমার জীবনের প্রতিটি দিন হোক আনন্দ, ভালোবাসা আর সুন্দর মুহূর্তে ভরপুর। তোমার মুখের হাসিটা যেন কখনো মলিন না হয়। জীবনের প্রতিটি স্বপ্ন পূরণ হোক, প্রতিটি পদক্ষেপে আসুক সফলতা আর প্রতিটি মুহূর্ত হয়ে উঠুক স্মরণীয়।
+
+সৃষ্টিকর্তার কাছে প্রার্থনা করি, তিনি যেন তোমাকে সুস্থ রাখেন, ভালো রাখেন এবং তোমার মনের সব নেক ইচ্ছা পূরণ করেন।
+
+অনেক অনেক ভালোবাসা ও শুভকামনা রইল। ❤️
+
+Happy Birthday! 🎂🥳 Stay Blessed & Keep Smiling! 💝
+        </div>
+
+    </section>
+
+    <button onclick="showSurprise()">
+        🎁 Open Your Surprise
+    </button>
+
+    <div class="surprise" id="surprise">
+
+        <h2>🎉 SURPRISE ROBIUL! 🎉</h2>
+
+        <div style="font-size:65px">💖🎂🥳</div>
+
+        <p style="font-size:18px; line-height:1.8">
+            You are special! ❤️<br>
+            May your life be filled with happiness,<br>
+            endless smiles and beautiful memories! ✨
+        </p>
+
+        <h2 style="margin-top:15px">
+            HAPPY BIRTHDAY! 💝
+        </h2>
+
+    </div>
+
+    <button class="music-btn" onclick="toggleMusic()" id="musicButton">
+        🎵 Play Birthday Music
+    </button>
+
+    <div class="footer">
+        Made with ❤️ for ROBIUL<br>
+        From: UNKNOWN 💝
+    </div>
+
+</main>
+
+<!-- Add your own birthday.mp3 file -->
+<audio id="birthdayMusic" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+// Floating balloons
+const balloonArea = document.getElementById("balloons");
+
+const balloons = ["🎈", "💗", "🎀", "💖", "🎈"];
+
+for(let i = 0; i < 15; i++) {
+    let balloon = document.createElement("div");
+
+    balloon.className = "balloon";
+    balloon.innerHTML = balloons[i % balloons.length];
+
+    balloon.style.left = Math.random() * 100 + "%";
+    balloon.style.animationDelay = Math.random() * 12 + "s";
+    balloon.style.animationDuration = (8 + Math.random() * 8) + "s";
+
+    balloonArea.appendChild(balloon);
+}
+
+// Surprise button
+function showSurprise() {
+
+    const surprise = document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+    surprise.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    confetti();
+
+}
+
+// Falling hearts
+function confetti() {
+
+    const emojis = ["💖", "💗", "💕", "✨", "🎉", "💝"];
+
+    for(let i = 0; i < 65; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.className = "heart";
+        heart.innerHTML = emojis[
+            Math.floor(Math.random() * emojis.length)
+        ];
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (15 + Math.random() * 20) + "px";
+        heart.style.animationDuration = (2 + Math.random() * 4) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+
+    }
+
+}
+
+// Music controls
+const music = document.getElementById("birthdayMusic");
+const musicButton = document.getElementById("musicButton");
+
+async function toggleMusic() {
+
+    if(music.paused) {
+
+        try {
+            await music.play();
+            musicButton.innerHTML = "⏸ Pause Music";
+        } catch(error) {
+            alert("Music file পাওয়া যায়নি! birthday.mp3 যোগ করো।");
+        }
+
+    } else {
+
+        music.pause();
+        musicButton.innerHTML = "🎵 Play Birthday Music";
+
+    }
+
+}
+
+// Initial celebration
+setTimeout(confetti, 1000);
+
+</script>
+
+</body>
+  </html>
